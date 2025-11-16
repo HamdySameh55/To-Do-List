@@ -1,0 +1,106 @@
+
+body {
+  background-color: black;
+
+}
+.App {
+  background-color: rgb(141, 141, 141);
+  text-align: center;
+  border: 2px solid rgb(61, 61, 61);
+  margin: 50px;
+  padding: 20px;
+  border-radius: 15px;
+  font-family: Arial, sans-serif;
+}
+
+.todo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.todo ul {
+  padding: 0;
+  width: 200px;
+}
+
+.list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  border-bottom: 1px solid gray;
+  width: 100%;
+  transition: background-color 0.2s;
+}
+
+.list:hover {
+  background-color: rgba(0,0,0,0.05);
+}
+
+.todo ul li {
+  width: 170px;
+  overflow-wrap: break-word;
+  list-style: none;
+  position: relative;
+  padding-left: 20px;
+  cursor: pointer;
+}
+
+.todo ul li::before {
+  content: "✨";
+  position: absolute;
+  left: 0;
+}
+
+.done {
+  text-decoration: line-through;
+
+}
+
+button {
+  margin-top: 10px;
+  margin-right: 5px;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: rgb(120, 120, 120);
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background-color: rgb(33, 33, 33);
+  color: white;
+}
+
+button.clear {
+  background-color: rgb(72, 50, 50);
+}
+
+button.clear:hover {
+  background-color: rgb(82, 82, 82);
+  color: white;
+}
+
+input {
+  margin-top: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid gray;
+  width: 180px;
+}
+
+input::placeholder {
+  font-style: italic;
+  color: darkgray;
+}
+
+.x {
+  cursor: pointer;
+  margin-left: 10px;
+}
+.to{
+  color: #000000;
+}
